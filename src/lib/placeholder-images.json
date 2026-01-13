@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-alarm-system",
+      "description": "A modern home security alarm panel mounted on a wall.",
+      "imageUrl": "https://images.unsplash.com/photo-1558002038-1055907df827?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbGFybSUyMHN5c3RlbXxlbnwwfHx8fDE3MjE4MzMyMDB8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "alarm system"
+    },
+    {
+      "id": "testimonial-avatar-1",
+      "description": "Avatar for the first client testimonial.",
+      "imageUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBmYWNlfGVufDB8fHx8MTc2ODIxNzE0N3ww&ixlib=rb-4.1.0&q=80&w=200",
+      "imageHint": "person face"
+    },
+    {
+      "id": "testimonial-avatar-2",
+      "description": "Avatar for the second client testimonial.",
+      "imageUrl": "https://images.unsplash.com/photo-1604072366595-e75dc92d6bdc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29tYW4lMjBmYWNlfGVufDB8fHx8MTc2ODE2NTUyM3ww&ixlib=rb-4.1.0&q=80&w=200",
+      "imageHint": "woman face"
+    },
+    {
+      "id": "testimonial-avatar-3",
+      "description": "Avatar for the third client testimonial.",
+      "imageUrl": "https://images.unsplash.com/photo-1611608822772-43a28a830759?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYW4lMjBmYWNlfGVufDB8fHx8MTc2ODIzOTkwMHww&ixlib=rb-4.1.0&q=80&w=200",
+      "imageHint": "man face"
+    }
+  ]
+}
